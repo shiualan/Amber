@@ -1,0 +1,610 @@
+{
+  "networks": [
+    "Endeavour Energy"
+  ],
+  "postcode": "2145",
+  "priceData": [
+    {
+      "tariffCode": "N71",
+      "network": "Endeavour Energy",
+      "intervals": [
+        {
+          "perKwh": 26.298,
+          "renewables": 20.654,
+          "nemTime": "2026-12-23T03:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 26.13806,
+          "renewables": 20.052,
+          "nemTime": "2026-12-23T03:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.98617,
+          "renewables": 21.041,
+          "nemTime": "2026-12-23T04:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 26.66647,
+          "renewables": 20.985,
+          "nemTime": "2026-12-23T04:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 26.21951,
+          "renewables": 21.861,
+          "nemTime": "2026-12-23T05:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.86045,
+          "renewables": 25.840000000000003,
+          "nemTime": "2026-12-23T05:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 24.24192,
+          "renewables": 36.659000000000006,
+          "nemTime": "2026-12-23T06:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 23.60873,
+          "renewables": 46.957,
+          "nemTime": "2026-12-23T06:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 22.65498,
+          "renewables": 56.464999999999996,
+          "nemTime": "2026-12-23T07:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 22.80081,
+          "renewables": 61.669,
+          "nemTime": "2026-12-23T07:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 24.11766,
+          "renewables": 64.68,
+          "nemTime": "2026-12-23T08:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 23.766,
+          "renewables": 65.46300000000001,
+          "nemTime": "2026-12-23T08:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 23.12378,
+          "renewables": 70.413,
+          "nemTime": "2026-12-23T09:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 14.94146,
+          "renewables": 72.32,
+          "nemTime": "2026-12-23T09:30:00+10:00",
+          "descriptor": "extremelyLow"
+        },
+        {
+          "perKwh": 15.49079,
+          "renewables": 68.485,
+          "nemTime": "2026-12-23T10:00:00+10:00",
+          "descriptor": "extremelyLow"
+        },
+        {
+          "perKwh": 16.46105,
+          "renewables": 66.29,
+          "nemTime": "2026-12-23T10:30:00+10:00",
+          "descriptor": "extremelyLow"
+        },
+        {
+          "perKwh": 15.84123,
+          "renewables": 67.786,
+          "nemTime": "2026-12-23T11:00:00+10:00",
+          "descriptor": "extremelyLow"
+        },
+        {
+          "perKwh": 16.58203,
+          "renewables": 63.547,
+          "nemTime": "2026-12-23T11:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 17.58678,
+          "renewables": 60.826,
+          "nemTime": "2026-12-23T12:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 16.7556,
+          "renewables": 58.485,
+          "nemTime": "2026-12-23T12:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 19.76392,
+          "renewables": 51.99,
+          "nemTime": "2026-12-23T13:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 28.43493,
+          "renewables": 47.408,
+          "nemTime": "2026-12-23T13:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 28.22086,
+          "renewables": 43.763999999999996,
+          "nemTime": "2026-12-23T14:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 28.63524,
+          "renewables": 40.066,
+          "nemTime": "2026-12-23T14:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 26.50469,
+          "renewables": 40.961999999999996,
+          "nemTime": "2026-12-23T15:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 38.2952,
+          "renewables": 40.223,
+          "nemTime": "2026-12-23T15:30:00+10:00",
+          "descriptor": "low"
+        },
+        {
+          "perKwh": 39.17881,
+          "renewables": 37.589,
+          "nemTime": "2026-12-23T16:00:00+10:00",
+          "descriptor": "low"
+        },
+        {
+          "perKwh": 38.77239,
+          "renewables": 33.184999999999995,
+          "nemTime": "2026-12-23T16:30:00+10:00",
+          "descriptor": "low"
+        },
+        {
+          "perKwh": 38.38506,
+          "renewables": 38.781,
+          "nemTime": "2026-12-23T17:00:00+10:00",
+          "descriptor": "low"
+        },
+        {
+          "perKwh": 35.56451,
+          "renewables": 41.103,
+          "nemTime": "2026-12-23T17:30:00+10:00",
+          "descriptor": "low"
+        },
+        {
+          "perKwh": 37.59775,
+          "renewables": 34.044000000000004,
+          "nemTime": "2026-12-23T18:00:00+10:00",
+          "descriptor": "low"
+        },
+        {
+          "perKwh": 38.14041,
+          "renewables": 26.302999999999997,
+          "nemTime": "2026-12-23T18:30:00+10:00",
+          "descriptor": "low"
+        },
+        {
+          "perKwh": 38.64446,
+          "renewables": 21.369,
+          "nemTime": "2026-12-23T19:00:00+10:00",
+          "descriptor": "low"
+        },
+        {
+          "perKwh": 25.62052,
+          "renewables": 20.288,
+          "nemTime": "2026-12-23T19:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.15806,
+          "renewables": 20.396,
+          "nemTime": "2026-12-23T20:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.19325,
+          "renewables": 20.491999999999997,
+          "nemTime": "2026-12-23T20:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.48215,
+          "renewables": 21.375,
+          "nemTime": "2026-12-23T21:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.10853,
+          "renewables": 22.492,
+          "nemTime": "2026-12-23T21:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.82567,
+          "renewables": 22.921,
+          "nemTime": "2026-12-23T22:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.22918,
+          "renewables": 23.718,
+          "nemTime": "2026-12-23T22:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.96449,
+          "renewables": 23.916999999999998,
+          "nemTime": "2026-12-23T23:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.87819,
+          "renewables": 24.897,
+          "nemTime": "2026-12-23T23:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 25.92078,
+          "renewables": 23.932000000000002,
+          "nemTime": "2026-12-24T00:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 26.67025,
+          "renewables": 24.823,
+          "nemTime": "2026-12-24T00:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 26.27505,
+          "renewables": 26.075,
+          "nemTime": "2026-12-24T01:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 26.47671,
+          "renewables": 26.459,
+          "nemTime": "2026-12-24T01:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 27.10496,
+          "renewables": 26.723999999999997,
+          "nemTime": "2026-12-24T02:00:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 27.75528,
+          "renewables": 25.579,
+          "nemTime": "2026-12-24T02:30:00+10:00",
+          "descriptor": "veryLow"
+        },
+        {
+          "perKwh": 27.97404,
+          "renewables": 25.125999999999998,
+          "nemTime": "2026-12-24T03:00:00+10:00",
+          "descriptor": "veryLow"
+        }
+      ]
+    }
+  ],
+  "feedInPriceData": [
+    {
+      "tariffCode": "NOTAPPLIC",
+      "network": "Endeavour Energy",
+      "intervals": [
+        {
+          "perKwh": 9.20607,
+          "renewables": 20.654,
+          "nemTime": "2026-12-23T03:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 9.06067,
+          "renewables": 20.052,
+          "nemTime": "2026-12-23T03:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.92259,
+          "renewables": 21.041,
+          "nemTime": "2026-12-23T04:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 9.54105,
+          "renewables": 20.985,
+          "nemTime": "2026-12-23T04:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 9.13472,
+          "renewables": 21.861,
+          "nemTime": "2026-12-23T05:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.8083,
+          "renewables": 25.840000000000003,
+          "nemTime": "2026-12-23T05:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 7.33691,
+          "renewables": 36.659000000000006,
+          "nemTime": "2026-12-23T06:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 6.76128,
+          "renewables": 46.957,
+          "nemTime": "2026-12-23T06:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 5.89423,
+          "renewables": 56.464999999999996,
+          "nemTime": "2026-12-23T07:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 6.02681,
+          "renewables": 61.669,
+          "nemTime": "2026-12-23T07:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 7.22395,
+          "renewables": 64.68,
+          "nemTime": "2026-12-23T08:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 6.90426,
+          "renewables": 65.46300000000001,
+          "nemTime": "2026-12-23T08:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 6.32041,
+          "renewables": 70.413,
+          "nemTime": "2026-12-23T09:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 6.08045,
+          "renewables": 72.32,
+          "nemTime": "2026-12-23T09:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 6.57984,
+          "renewables": 68.485,
+          "nemTime": "2026-12-23T10:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 7.46189,
+          "renewables": 66.29,
+          "nemTime": "2026-12-23T10:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 6.89842,
+          "renewables": 67.786,
+          "nemTime": "2026-12-23T11:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 7.57188,
+          "renewables": 63.547,
+          "nemTime": "2026-12-23T11:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.48528,
+          "renewables": 60.826,
+          "nemTime": "2026-12-23T12:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 7.72967,
+          "renewables": 58.485,
+          "nemTime": "2026-12-23T12:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 10.4645,
+          "renewables": 51.99,
+          "nemTime": "2026-12-23T13:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 11.14874,
+          "renewables": 47.408,
+          "nemTime": "2026-12-23T13:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 10.95413,
+          "renewables": 43.763999999999996,
+          "nemTime": "2026-12-23T14:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 11.33083,
+          "renewables": 40.066,
+          "nemTime": "2026-12-23T14:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 9.39397,
+          "renewables": 40.961999999999996,
+          "nemTime": "2026-12-23T15:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.39952,
+          "renewables": 40.223,
+          "nemTime": "2026-12-23T15:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 9.2028,
+          "renewables": 37.589,
+          "nemTime": "2026-12-23T16:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.83333,
+          "renewables": 33.184999999999995,
+          "nemTime": "2026-12-23T16:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.48121,
+          "renewables": 38.781,
+          "nemTime": "2026-12-23T17:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 5.91707,
+          "renewables": 41.103,
+          "nemTime": "2026-12-23T17:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 7.76548,
+          "renewables": 34.044000000000004,
+          "nemTime": "2026-12-23T18:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.2588,
+          "renewables": 26.302999999999997,
+          "nemTime": "2026-12-23T18:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.71702,
+          "renewables": 21.369,
+          "nemTime": "2026-12-23T19:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.59018,
+          "renewables": 20.288,
+          "nemTime": "2026-12-23T19:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.16976,
+          "renewables": 20.396,
+          "nemTime": "2026-12-23T20:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.20175,
+          "renewables": 20.491999999999997,
+          "nemTime": "2026-12-23T20:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.4644,
+          "renewables": 21.375,
+          "nemTime": "2026-12-23T21:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.12473,
+          "renewables": 22.492,
+          "nemTime": "2026-12-23T21:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.77668,
+          "renewables": 22.921,
+          "nemTime": "2026-12-23T22:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.23442,
+          "renewables": 23.718,
+          "nemTime": "2026-12-23T22:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.90289,
+          "renewables": 23.916999999999998,
+          "nemTime": "2026-12-23T23:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.82443,
+          "renewables": 24.897,
+          "nemTime": "2026-12-23T23:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 8.86315,
+          "renewables": 23.932000000000002,
+          "nemTime": "2026-12-24T00:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 9.54448,
+          "renewables": 24.823,
+          "nemTime": "2026-12-24T00:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 9.18521,
+          "renewables": 26.075,
+          "nemTime": "2026-12-24T01:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 9.36853,
+          "renewables": 26.459,
+          "nemTime": "2026-12-24T01:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 9.93967,
+          "renewables": 26.723999999999997,
+          "nemTime": "2026-12-24T02:00:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 10.53088,
+          "renewables": 25.579,
+          "nemTime": "2026-12-24T02:30:00+10:00",
+          "descriptor": "high"
+        },
+        {
+          "perKwh": 10.72975,
+          "renewables": 25.125999999999998,
+          "nemTime": "2026-12-24T03:00:00+10:00",
+          "descriptor": "high"
+        }
+      ]
+    }
+  ]
+}
